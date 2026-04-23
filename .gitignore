@@ -43,6 +43,7 @@ Thumbs.db
 
 # EPUB files (muito grandes para git)
 *.epub
+books/
 
 # Pytest
 .pytest_cache/
